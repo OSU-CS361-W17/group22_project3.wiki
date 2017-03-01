@@ -2,7 +2,7 @@ Ehmar Khan
 
 **The card**
 
-As the user,  want civilian ships to have no armor, so that they get destroyed on first hit regardless of their size.
+As the user, I want civilian ships to have no armor, so that they get destroyed on first hit regardless of their size.
 
 **Conversation**
 * The civilian ships (clipper and dinghy) need to be added to the game before implementing this user story.
