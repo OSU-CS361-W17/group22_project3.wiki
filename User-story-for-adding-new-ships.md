@@ -8,7 +8,6 @@ CONVERSATION:
 
 	-Add a Dinghy to the game, Dinghy has a size of 1
 
-	- Clipper and Dinghy die in one hit
 
 CONFIRMATION:
 
@@ -16,7 +15,6 @@ CONFIRMATION:
 
 	-Player can now add a ship called Dinghy from the drop down menu
 
-	-When either of the clipper or dinghy should “die” or show its sunk when hit only once.
 
 INVEST 
 
