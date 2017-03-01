@@ -1,16 +1,18 @@
 Ehmar Khan
 
-The civilian ships need to be destroyed on the first hit, as they don't have any armor.
+**The card**
 
-Conversation:
+As the user,  want civilian ships to have no armor, so that they get destroyed on first hit regardless of their size.
+
+**Conversation**
 * The civilian ships (clipper and dinghy) need to be added to the game before implementing this user story.
 * On getting hit first time, the ships should be destroyed.
 
-Confirmation:
+**Confirmation**
 * If the user's civilian ship is hit first time, they'd see the entire ship turn red.
 * On hitting a computer civilian ship, the ship turns red.
 
-INVEST
+**INVEST**
 
 I: It is independent because it's just an extra feature being added to the game.
 
