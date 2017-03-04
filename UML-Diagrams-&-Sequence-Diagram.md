@@ -4,6 +4,6 @@ UML diagram 1 for battleship class structure from Project Stage 2 (Munisha Parik
 
 UML diagram 2 for Project Stage 3 expected battleship class structure (Ehmar Khan): [Click Here](https://drive.google.com/file/d/0B1WWUl9vD4DEWkRwOU9xbWNvcTA/view?usp=sharing)
 
-
+UML diagram 2 for Project Stage 3 expected battleship class structure (Cade Raichart): 
 
 
