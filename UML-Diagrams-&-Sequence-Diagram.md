@@ -4,5 +4,7 @@ UML diagram 1 for battleship class structure from Project Stage 2 (Munisha Parik
 
 UML diagram 2 for Project Stage 3 expected battleship class structure (Ehmar Khan):
 
+![](C:\Users\khane\Desktop\UML_2.jpg)
+
 
 
